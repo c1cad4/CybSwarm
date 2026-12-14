@@ -1,18 +1,17 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`AGENTS`　/　`PYTHON`
+
 # CybSwarm
 
-Координация и выполнение задач группами агентов
+**Check the whole team before writing to memory.**
 
-## Реализовано
+A task uses 1–8 registered agents. The coordinator checks every permission first. A failed local transaction rolls back SQLite writes. External effects fall outside that guarantee.
 
-Детерминированная координация 1–8 зарегистрированных агентов. Все capabilities проверяются до начала записи. Транзакционная гарантия распространяется на локальную SQLite память; внешние side effects в эту версию не входят.
+**Test locally** · Python 3.12+
 
-## Проверка
-
-```bash
+```sh
 python3 -m unittest discover -s tests -v
 ```
 
+---
 
-## Интеграция
-
-[Сквозной API и UI](https://github.com/c1cad4/CybCore) · [Карта экосистемы](https://github.com/c1cad4/cybOS)
+[Source](cybswarm/) · [Tests](tests/) · [CybCore API](https://github.com/c1cad4/CybCore) · [License](LICENSE)
